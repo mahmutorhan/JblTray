@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RootNamespace>JblTray</RootNamespace>
+    <AssemblyName>JblTray</AssemblyName>
+    <Version>0.13.0</Version>
+    <Product>JblTray</Product>
+    <Description>Battery, noise control and audio output for JBL Tune 680NC from the Windows tray</Description>
+    <Copyright>Copyright (c) 2026 Mahmut Orhan, MIT License</Copyright>
+    <Authors>Mahmut Orhan</Authors>
+    <RepositoryUrl>https://github.com/mahmutorhan/JblTray</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ses cikislari ve ses duzeyi (Windows Core Audio) -->
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Dil dosyalari exe'nin icine gomulur. Exe'nin yaninda Lang\xx.json varsa o oncelikli. -->
+    <EmbeddedResource Include="Lang\*.json" LogicalName="lang.%(Filename).json" />
+
+    <!-- Assets\kulaklik.png varsa exe'nin icine gomulur; yoksa vektor cizim kullanilir -->
+    <EmbeddedResource Include="Assets\kulaklik.png" LogicalName="kulaklik.png" Condition="Exists('Assets\kulaklik.png')" />
+  </ItemGroup>
+
+</Project>

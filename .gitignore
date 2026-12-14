@@ -1,0 +1,26 @@
+# Derleme ciktilari
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Gunluk ve gecici dosyalar
+*.log
+*.tmp
+
+# Bluetooth kayitlari (kisisel veri icerebilir)
+*.cfa
+btsnoop*
+bugreport*
+
+# Kulaklik gorseli marka logosu iceriyorsa depoya koymamak icin asagidaki satirin basindaki # isaretini kaldirin
+# Assets/kulaklik.png

@@ -1,0 +1,9 @@
+kulaklik.png (optional / istege bagli)
+
+EN: Put a square, transparent PNG named "kulaklik.png" here (at least 512x512)
+    and rebuild. It is embedded in the exe and shown in the panel and the card.
+    Without it the app draws a simple headphone. Avoid brand logos if you publish it.
+
+TR: Buraya "kulaklik.png" adinda kare, seffaf bir PNG koy (en az 512x512) ve
+    yeniden derle. Exe'ye gomulur, panelde ve kartta gorunur. Yoksa program basit
+    bir kulaklik cizer. Yayimlayacaksan marka logosu olmayan bir gorsel kullan.
