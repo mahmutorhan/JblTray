@@ -8,9 +8,10 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+	<ApplicationIcon>app.ico</ApplicationIcon>
     <RootNamespace>JblTray</RootNamespace>
     <AssemblyName>JblTray</AssemblyName>
-    <Version>0.13.0</Version>
+    <Version>0.14.0</Version>
     <Product>JblTray</Product>
     <Description>Battery, noise control and audio output for JBL Tune 680NC from the Windows tray</Description>
     <Copyright>Copyright (c) 2026 Mahmut Orhan, MIT License</Copyright>

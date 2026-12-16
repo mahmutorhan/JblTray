@@ -264,6 +264,11 @@ sealed class PanelForm : Form
         HiddenAt = DateTime.UtcNow;
     }
 
+    private void InitializeComponent()
+    {
+
+    }
+
     protected override void OnFormClosing(FormClosingEventArgs e)
     {
         if (e.CloseReason == CloseReason.UserClosing)

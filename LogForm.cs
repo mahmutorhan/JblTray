@@ -29,6 +29,8 @@ sealed class LogForm : Form
         StartPosition = FormStartPosition.CenterScreen;
         Font = Theme.BodyFont;
         KeyPreview = true;
+        Icon = AppIcon.Get();   // gorev cubugunda ve baslik cubugunda program ikonu
+        ShowInTaskbar = true;
 
         _liste = new ListBox
         {
@@ -62,7 +64,7 @@ sealed class LogForm : Form
             Margin = Padding.Empty,
         };
         // Sagdan sola: Kapat en sagda
-        dugmeler.Controls.AddRange(new Control[] { _kapat, _klasor, _temizle, _kopyala });
+        dugmeler.Controls.AddRange([_kapat, _klasor, _temizle, _kopyala]);
 
         _alt = new TableLayoutPanel
         {
@@ -221,7 +223,8 @@ sealed class LogForm : Form
         _alt.BackColor = _t.Back;
         _ayrinti.BackColor = _t.Back;
         _ayrinti.ForeColor = _t.Text;
-        foreach (var b in new[] { _kopyala, _temizle, _klasor, _kapat })
+        Button[] hepsi = [_kopyala, _temizle, _klasor, _kapat];
+        foreach (var b in hepsi)
         {
             b.BackColor = _t.Hover;
             b.ForeColor = _t.Text;

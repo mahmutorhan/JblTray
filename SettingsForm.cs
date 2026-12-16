@@ -29,6 +29,7 @@ sealed class SettingsForm : Form
         ShowInTaskbar = false;
         AutoScaleMode = AutoScaleMode.None;
         KeyPreview = true;
+        Icon = AppIcon.Get();
 
         _theme.Seg.SegmentClicked += i => ThemeClicked?.Invoke(ThemeModes[i]);
         _lang.Seg.SegmentClicked += i => LanguageClicked?.Invoke(Languages[i]);
@@ -157,6 +158,11 @@ sealed class SettingsForm : Form
             return;
         }
         base.OnFormClosing(e);
+    }
+
+    private void InitializeComponent()
+    {
+
     }
 
     [DllImport("dwmapi.dll")]
